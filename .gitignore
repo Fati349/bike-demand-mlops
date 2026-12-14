@@ -1,0 +1,18 @@
+# Données (non versionnées)
+data/*
+!data/.gitkeep
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# MLflow
+mlruns/
+mlartifacts/
+
+# Divers
+.env
+.DS_Store
